@@ -3,13 +3,13 @@ title: Menu principal
 items:
 - title: El proyecto
   slug: el-proyecto
-  target: "/es/el-proyecto/"
+  target: "/el-proyecto/"
   kind: page
   new_tab: false
   children:
   - title: Memoria popular del carbón
     slug: memoria-popular-del-carbon
-    target: "/es/el-proyecto/memoria-popular-del-carbon/"
+    target: "/el-proyecto/memoria-popular-del-carbon/"
     kind: page
     new_tab: false
     children: []
@@ -18,7 +18,7 @@ items:
     file: content/es/pages/el-proyecto/memoria-popular-del-carbon/_index.html
   - title: Ciencia abierta
     slug: ciencia-abierta
-    target: "/es/el-proyecto/ciencia-abierta/"
+    target: "/el-proyecto/ciencia-abierta/"
     kind: page
     new_tab: false
     children: []
@@ -26,13 +26,13 @@ items:
     path: "/pages/el-proyecto/ciencia-abierta"
     file: content/es/pages/el-proyecto/ciencia-abierta/_index.html
   descendants_targets:
-  - "/es/el-proyecto/ciencia-abierta/"
-  - "/es/el-proyecto/memoria-popular-del-carbon/"
+  - "/el-proyecto/ciencia-abierta/"
+  - "/el-proyecto/memoria-popular-del-carbon/"
   path: "/pages/el-proyecto"
   file: content/es/pages/el-proyecto/_index.html
 - title: Quiénes somos
   slug: quienes-somos
-  target: "/es/quienes-somos-1/"
+  target: "/quienes-somos-1/"
   kind: page
   new_tab: false
   children: []
@@ -41,7 +41,7 @@ items:
   file: content/es/persons/_index.html
 - title: Testimonios contados
   slug: testimonios-contados
-  target: "/es/testimonios-contados/"
+  target: "/testimonios-contados/"
   kind: page
   new_tab: false
   children: []
@@ -50,7 +50,7 @@ items:
   file: content/es/pages/testimonios-contados/_index.html
 - title: Projets
   slug: projets
-  target: "/es/projets/"
+  target: "/projets/"
   kind: page
   new_tab: false
   children: []
@@ -59,7 +59,7 @@ items:
   file: content/es/projects/_index.html
 - title: Organisations
   slug: organisations
-  target: "/es/organisations/"
+  target: "/organisations/"
   kind: page
   new_tab: false
   children: []
@@ -68,13 +68,13 @@ items:
   file: content/es/organizations/_index.html
 - title: Fotos y películas
   slug: fotos-y-peliculas
-  target: "/es/fotos-y-peliculas/"
+  target: "/fotos-y-peliculas/"
   kind: page
   new_tab: false
   children:
   - title: Acervos familiares
     slug: acervos-familiares
-    target: "/es/fotos-y-peliculas/acervos-familiares/"
+    target: "/fotos-y-peliculas/acervos-familiares/"
     kind: page
     new_tab: false
     children: []
@@ -83,7 +83,7 @@ items:
     file: content/es/pages/fotos-y-peliculas/acervos-familiares/_index.html
   - title: Documentales
     slug: documentales
-    target: "/es/fotos-y-peliculas/documentales/"
+    target: "/fotos-y-peliculas/documentales/"
     kind: page
     new_tab: false
     children: []
@@ -92,7 +92,7 @@ items:
     file: content/es/pages/fotos-y-peliculas/documentales/_index.html
   - title: Las carboneras en la prensa
     slug: las-carboneras-en-la-prensa
-    target: "/es/fotos-y-peliculas/las-carboneras-en-la-prensa/"
+    target: "/fotos-y-peliculas/las-carboneras-en-la-prensa/"
     kind: page
     new_tab: false
     children: []
@@ -100,20 +100,20 @@ items:
     path: "/pages/fotos-y-peliculas/las-carboneras-en-la-prensa"
     file: content/es/pages/fotos-y-peliculas/las-carboneras-en-la-prensa/_index.html
   descendants_targets:
-  - "/es/fotos-y-peliculas/acervos-familiares/"
-  - "/es/fotos-y-peliculas/documentales/"
-  - "/es/fotos-y-peliculas/las-carboneras-en-la-prensa/"
+  - "/fotos-y-peliculas/acervos-familiares/"
+  - "/fotos-y-peliculas/documentales/"
+  - "/fotos-y-peliculas/las-carboneras-en-la-prensa/"
   path: "/pages/fotos-y-peliculas"
   file: content/es/pages/fotos-y-peliculas/_index.html
 - title: Paisajes escondidos
   slug: paisajes-escondidos
-  target: "/es/paisajes-escondidos/"
+  target: "/paisajes-escondidos/"
   kind: page
   new_tab: false
   children:
   - title: Hornos
     slug: hornos
-    target: "/es/paisajes-escondidos/hornos/"
+    target: "/paisajes-escondidos/hornos/"
     kind: page
     new_tab: false
     children: []
@@ -122,7 +122,7 @@ items:
     file: content/es/pages/paisajes-escondidos/hornos/_index.html
   - title: La memoria del monte
     slug: la-memoria-del-monte
-    target: "/es/paisajes-escondidos/la-memoria-del-monte/"
+    target: "/paisajes-escondidos/la-memoria-del-monte/"
     kind: page
     new_tab: false
     children: []
@@ -131,7 +131,7 @@ items:
     file: content/es/pages/paisajes-escondidos/la-memoria-del-monte/_index.html
   - title: Infraestructuras carboneras
     slug: infraestructuras-carboneras
-    target: "/es/paisajes-escondidos/infraestructuras-carboneras/"
+    target: "/paisajes-escondidos/infraestructuras-carboneras/"
     kind: page
     new_tab: false
     children: []
@@ -140,7 +140,7 @@ items:
     file: content/es/pages/paisajes-escondidos/infraestructuras-carboneras/_index.html
   - title: Deforestaciones olvidadas
     slug: deforestaciones-olvidadas
-    target: "/es/paisajes-escondidos/deforestaciones-olvidadas/"
+    target: "/paisajes-escondidos/deforestaciones-olvidadas/"
     kind: page
     new_tab: false
     children: []
@@ -148,21 +148,21 @@ items:
     path: "/pages/paisajes-escondidos/deforestaciones-olvidadas"
     file: content/es/pages/paisajes-escondidos/deforestaciones-olvidadas/_index.html
   descendants_targets:
-  - "/es/paisajes-escondidos/deforestaciones-olvidadas/"
-  - "/es/paisajes-escondidos/hornos/"
-  - "/es/paisajes-escondidos/infraestructuras-carboneras/"
-  - "/es/paisajes-escondidos/la-memoria-del-monte/"
+  - "/paisajes-escondidos/deforestaciones-olvidadas/"
+  - "/paisajes-escondidos/hornos/"
+  - "/paisajes-escondidos/infraestructuras-carboneras/"
+  - "/paisajes-escondidos/la-memoria-del-monte/"
   path: "/pages/paisajes-escondidos"
   file: content/es/pages/paisajes-escondidos/_index.html
 - title: Arqueología de las carboneras
   slug: arqueologia-de-las-carboneras
-  target: "/es/arqueologia-de-las-carboneras/"
+  target: "/arqueologia-de-las-carboneras/"
   kind: page
   new_tab: false
   children:
   - title: El sitio BS3
     slug: el-sitio-bs3
-    target: "/es/arqueologia-de-las-carboneras/el-sitio-bs3/"
+    target: "/arqueologia-de-las-carboneras/el-sitio-bs3/"
     kind: page
     new_tab: false
     children: []
@@ -171,7 +171,7 @@ items:
     file: content/es/pages/arqueologia-de-las-carboneras/el-sitio-bs3/_index.html
   - title: Hablan los carbones
     slug: hablan-los-carbones
-    target: "/es/arqueologia-de-las-carboneras/hablan-los-carbones/"
+    target: "/arqueologia-de-las-carboneras/hablan-los-carbones/"
     kind: page
     new_tab: false
     children: []
@@ -179,13 +179,13 @@ items:
     path: "/pages/arqueologia-de-las-carboneras/hablan-los-carbones"
     file: content/es/pages/arqueologia-de-las-carboneras/hablan-los-carbones/_index.html
   descendants_targets:
-  - "/es/arqueologia-de-las-carboneras/el-sitio-bs3/"
-  - "/es/arqueologia-de-las-carboneras/hablan-los-carbones/"
+  - "/arqueologia-de-las-carboneras/el-sitio-bs3/"
+  - "/arqueologia-de-las-carboneras/hablan-los-carbones/"
   path: "/pages/arqueologia-de-las-carboneras"
   file: content/es/pages/arqueologia-de-las-carboneras/_index.html
 - title: Mapas
   slug: mapas
-  target: "/es/mapas/"
+  target: "/mapas/"
   kind: page
   new_tab: false
   children: []
@@ -194,7 +194,7 @@ items:
   file: content/es/pages/mapas/_index.html
 - title: Cancionero carbonero
   slug: cancionero-carbonero
-  target: "/es/cancionero-carbonero/"
+  target: "/cancionero-carbonero/"
   kind: page
   new_tab: false
   children: []
@@ -203,7 +203,7 @@ items:
   file: content/es/pages/cancionero-carbonero/_index.html
 - title: Memorias en territorio
   slug: memorias-en-territorio
-  target: "/es/memorias-en-territorio/"
+  target: "/memorias-en-territorio/"
   kind: page
   new_tab: false
   children: []
@@ -212,7 +212,7 @@ items:
   file: content/es/pages/memorias-en-territorio/_index.html
 - title: Contribuí al proyecto
   slug: contribui-al-proyecto
-  target: "/es/contribui-al-proyecto/"
+  target: "/contribui-al-proyecto/"
   kind: page
   new_tab: false
   children: []
@@ -221,7 +221,7 @@ items:
   file: content/es/pages/contribui-al-proyecto/_index.html
 - title: Bitácora de investigación
   slug: bitacora-de-investigacion
-  target: "/es/bitacora-de-investigacion/"
+  target: "/bitacora-de-investigacion/"
   kind: page
   new_tab: false
   children: []
@@ -230,7 +230,7 @@ items:
   file: content/es/pages/bitacora-de-investigacion/_index.html
 - title: Contactos
   slug: contactos
-  target: "/es/contactos/"
+  target: "/contactos/"
   kind: page
   new_tab: false
   children: []
@@ -239,7 +239,7 @@ items:
   file: content/es/pages/contactos/_index.html
 - title: Actualités
   slug: actualites
-  target: "/es/actualites/"
+  target: "/actualites/"
   kind: page
   new_tab: false
   children: []
@@ -248,7 +248,7 @@ items:
   file: content/es/posts/_index.html
 - title: Agenda
   slug: agenda
-  target: "/es/agenda/"
+  target: "/agenda/"
   kind: page
   new_tab: false
   children: []
@@ -257,7 +257,7 @@ items:
   file: content/es/events/_index.html
 - title: Expositions
   slug: expositions
-  target: "/es/expositions/"
+  target: "/expositions/"
   kind: page
   new_tab: false
   children: []
@@ -266,7 +266,7 @@ items:
   file: content/es/exhibitions/_index.html
 - title: Fichiers
   slug: fichiers
-  target: "/es/fichiers/"
+  target: "/fichiers/"
   kind: page
   new_tab: false
   children: []
@@ -275,7 +275,7 @@ items:
   file: content/es/files/_index.html
 - title: El monte después del carbón
   slug: el-monte-despues-del-carbon
-  target: "/es/el-monte-despues-del-carbon/"
+  target: "/el-monte-despues-del-carbon/"
   kind: page
   new_tab: false
   children: []

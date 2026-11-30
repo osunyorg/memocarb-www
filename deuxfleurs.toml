@@ -15,148 +15,196 @@ for = ["**/*.png", "**/*.jpg", "**/*.jpeg", "**/*.gif", "**/*.webp"]
 Cache-Control = "max-age=31536000, no-transform, public"
 
 [[redirects]]
-from = "/arqueologia-de-las-carboneras/el-sitio-bs3/index.html"
-to = "/fr/arqueologia-de-las-carboneras/el-sitio-bs3/"
-
-[[redirects]]
-from = "/fichiers/index.html"
-to = "/fr/fichiers/"
+from = "/es/fichiers/2026/a-memocarb-josefagundez1-2024-06-28/index.html"
+to = "/fichiers/2026/a-memocarb-josefagundez1-2024-06-28/"
 
 [[redirects]]
 from = "/entrevistas-1/2026-jose-pita-casella/index.html"
 to = "/fr/entrevistas-1/2026-jose-pita-casella/"
 
 [[redirects]]
+from = "/es/agenda/index.html"
+to = "/agenda/"
+
+[[redirects]]
 from = "/fr/personnes/pierre-gautreau/index.html"
 to = "/fr/quienes-somos-1/pierre-gautreau/"
 
 [[redirects]]
-from = "/politique-de-confidentialite/index.html"
-to = "/fr/politique-de-confidentialite/"
+from = "/es/quienes-somos-1/mathilde-maubert-zuniga/index.html"
+to = "/quienes-somos-1/mathilde-maubert-zuniga/"
 
 [[redirects]]
-from = "/paisajes-escondidos/index.html"
-to = "/fr/paisajes-escondidos/"
+from = "/es/projets/2026-quico-fagundez/index.html"
+to = "/projets/2026-quico-fagundez/"
+
+[[redirects]]
+from = "/es/cancionero-carbonero/index.html"
+to = "/cancionero-carbonero/"
+
+[[redirects]]
+from = "/es/paisajes-escondidos/deforestaciones-olvidadas/index.html"
+to = "/paisajes-escondidos/deforestaciones-olvidadas/"
 
 [[redirects]]
 from = "/fr/personnes/equipe-editoriale/index.html"
 to = "/fr/quienes-somos-1/equipe-editoriale/"
 
 [[redirects]]
-from = "/agenda/index.html"
-to = "/fr/agenda/"
+from = "/es/mentions-legales/index.html"
+to = "/mentions-legales/"
+
+[[redirects]]
+from = "/es/index.html"
+to = "/"
 
 [[redirects]]
 from = "/entrevistas-1/index.html"
 to = "/fr/entrevistas-1/"
 
 [[redirects]]
+from = "/es/el-monte-despues-del-carbon/index.html"
+to = "/el-monte-despues-del-carbon/"
+
+[[redirects]]
 from = "/entrevistas-1/2024-jose-fagundez/index.html"
 to = "/fr/entrevistas-1/2024-jose-fagundez/"
 
 [[redirects]]
-from = "/contactos/index.html"
-to = "/fr/contactos/"
+from = "/es/paisajes-escondidos/hornos/index.html"
+to = "/paisajes-escondidos/hornos/"
+
+[[redirects]]
+from = "/es/quienes-somos-1/michelle-elliott/index.html"
+to = "/quienes-somos-1/michelle-elliott/"
+
+[[redirects]]
+from = "/es/quienes-somos-1/equipe-editoriale/index.html"
+to = "/quienes-somos-1/equipe-editoriale/"
+
+[[redirects]]
+from = "/es/politique-de-confidentialite/index.html"
+to = "/politique-de-confidentialite/"
+
+[[redirects]]
+from = "/es/actualites/index.html"
+to = "/actualites/"
+
+[[redirects]]
+from = "/es/fichiers/2026/b-memocarb-josefagundez2-2024-06-28/index.html"
+to = "/fichiers/2026/b-memocarb-josefagundez2-2024-06-28/"
+
+[[redirects]]
+from = "/es/expositions/index.html"
+to = "/expositions/"
 
 [[redirects]]
 from = "/personnes/index.html"
 to = "/fr/quienes-somos-1/"
 
 [[redirects]]
-from = "/testimonios-contados/index.html"
-to = "/fr/testimonios-contados/"
+from = "/es/paisajes-escondidos/la-memoria-del-monte/index.html"
+to = "/paisajes-escondidos/la-memoria-del-monte/"
 
 [[redirects]]
-from = "/organisations/index.html"
-to = "/fr/organisations/"
+from = "/es/fichiers/index.html"
+to = "/fichiers/"
 
 [[redirects]]
-from = "/paisajes-escondidos/la-memoria-del-monte/index.html"
-to = "/fr/paisajes-escondidos/la-memoria-del-monte/"
+from = "/es/quienes-somos-1/elias-brum/index.html"
+to = "/quienes-somos-1/elias-brum/"
 
 [[redirects]]
-from = "/paisajes-escondidos/deforestaciones-olvidadas/index.html"
-to = "/fr/paisajes-escondidos/deforestaciones-olvidadas/"
+from = "/es/contribui-al-proyecto/index.html"
+to = "/contribui-al-proyecto/"
+
+[[redirects]]
+from = "/es/el-proyecto/memoria-popular-del-carbon/index.html"
+to = "/el-proyecto/memoria-popular-del-carbon/"
+
+[[redirects]]
+from = "/es/testimonios-contados/index.html"
+to = "/testimonios-contados/"
+
+[[redirects]]
+from = "/es/contactos/index.html"
+to = "/contactos/"
 
 [[redirects]]
 from = "/fr/personnes/index.html"
 to = "/fr/quienes-somos-1/"
 
 [[redirects]]
-from = "/actualites/index.html"
-to = "/fr/actualites/"
+from = "/es/fotos-y-peliculas/index.html"
+to = "/fotos-y-peliculas/"
+
+[[redirects]]
+from = "/es/el-proyecto/index.html"
+to = "/el-proyecto/"
+
+[[redirects]]
+from = "/es/paisajes-escondidos/infraestructuras-carboneras/index.html"
+to = "/paisajes-escondidos/infraestructuras-carboneras/"
+
+[[redirects]]
+from = "/es/fotos-y-peliculas/documentales/index.html"
+to = "/fotos-y-peliculas/documentales/"
+
+[[redirects]]
+from = "/es/bitacora-de-investigacion/index.html"
+to = "/bitacora-de-investigacion/"
 
 [[redirects]]
 from = "/fr/personnes/categories/equipo/index.html"
 to = "/fr/quienes-somos-1/categories/equipo/"
 
 [[redirects]]
-from = "/memorias-en-territorio/index.html"
-to = "/fr/memorias-en-territorio/"
+from = "/es/projets/index.html"
+to = "/projets/"
 
 [[redirects]]
-from = "/mentions-legales/index.html"
-to = "/fr/mentions-legales/"
+from = "/es/quienes-somos-1/pierre-gautreau/index.html"
+to = "/quienes-somos-1/pierre-gautreau/"
 
 [[redirects]]
-from = "/fichiers/2026/a-memocarb-josefagundez1-2024-06-28/index.html"
-to = "/fr/fichiers/2026/a-memocarb-josefagundez1-2024-06-28/"
+from = "/es/quienes-somos-1/adriana-davila/index.html"
+to = "/quienes-somos-1/adriana-davila/"
 
 [[redirects]]
 from = "/el-proyecto-1/memoria-popular-del-carbon/index.html"
 to = "/fr/el-proyecto-1/memoria-popular-del-carbon/"
 
 [[redirects]]
-from = "/plan-du-site/index.html"
-to = "/fr/plan-du-site/"
+from = "/es/quienes-somos-1/index.html"
+to = "/quienes-somos-1/"
 
 [[redirects]]
-from = "/arqueologia-de-las-carboneras/hablan-los-carbones/index.html"
-to = "/fr/arqueologia-de-las-carboneras/hablan-los-carbones/"
+from = "/es/projets/2026-luis-pesenti/index.html"
+to = "/projets/2026-luis-pesenti/"
 
 [[redirects]]
-from = "/fotos-y-peliculas/documentales/index.html"
-to = "/fr/fotos-y-peliculas/documentales/"
-
-[[redirects]]
-from = "/contribui-al-proyecto/index.html"
-to = "/fr/contribui-al-proyecto/"
-
-[[redirects]]
-from = "/bitacora-de-investigacion/index.html"
-to = "/fr/bitacora-de-investigacion/"
-
-[[redirects]]
-from = "/expositions/archives-expositions/index.html"
-to = "/fr/expositions/archives-expositions/"
-
-[[redirects]]
-from = "/accessibilite/index.html"
-to = "/fr/accessibilite/"
-
-[[redirects]]
-from = "/paisajes-escondidos/infraestructuras-carboneras/index.html"
-to = "/fr/paisajes-escondidos/infraestructuras-carboneras/"
-
-[[redirects]]
-from = "/arqueologia-de-las-carboneras/index.html"
-to = "/fr/arqueologia-de-las-carboneras/"
-
-[[redirects]]
-from = "/paisajes-escondidos/hornos/index.html"
-to = "/fr/paisajes-escondidos/hornos/"
-
-[[redirects]]
-from = "/fotos-y-peliculas/index.html"
-to = "/fr/fotos-y-peliculas/"
+from = "/es/accessibilite/index.html"
+to = "/accessibilite/"
 
 [[redirects]]
 from = "/personnes/equipe-editoriale/index.html"
 to = "/fr/quienes-somos-1/equipe-editoriale/"
 
 [[redirects]]
+from = "/es/memorias-en-territorio/index.html"
+to = "/memorias-en-territorio/"
+
+[[redirects]]
+from = "/es/projets/2024-jose-fagundez/index.html"
+to = "/projets/2024-jose-fagundez/"
+
+[[redirects]]
 from = "/personnes/pierre-gautreau/index.html"
 to = "/fr/quienes-somos-1/pierre-gautreau/"
+
+[[redirects]]
+from = "/es/quienes-somos-1/federico-berrade/index.html"
+to = "/quienes-somos-1/federico-berrade/"
 
 [[redirects]]
 from = "/personnes/categories/equipo/index.html"
@@ -167,32 +215,56 @@ from = "/testimonios/2024-jose-fagundez/index.html"
 to = "/fr/entrevistas-1/2024-jose-fagundez/"
 
 [[redirects]]
-from = "/fichiers/2026/b-memocarb-josefagundez2-2024-06-28/index.html"
-to = "/fr/fichiers/2026/b-memocarb-josefagundez2-2024-06-28/"
+from = "/es/fotos-y-peliculas/acervos-familiares/index.html"
+to = "/fotos-y-peliculas/acervos-familiares/"
 
 [[redirects]]
-from = "/fotos-y-peliculas/las-carboneras-en-la-prensa/index.html"
-to = "/fr/fotos-y-peliculas/las-carboneras-en-la-prensa/"
+from = "/es/quienes-somos-1/christine-lucas/index.html"
+to = "/quienes-somos-1/christine-lucas/"
 
 [[redirects]]
-from = "/mapas/index.html"
-to = "/fr/mapas/"
+from = "/es/fotos-y-peliculas/las-carboneras-en-la-prensa/index.html"
+to = "/fotos-y-peliculas/las-carboneras-en-la-prensa/"
 
 [[redirects]]
-from = "/cancionero-carbonero/index.html"
-to = "/fr/cancionero-carbonero/"
+from = "/es/organisations/index.html"
+to = "/organisations/"
 
 [[redirects]]
-from = "/expositions/index.html"
-to = "/fr/expositions/"
+from = "/es/mapas/index.html"
+to = "/mapas/"
+
+[[redirects]]
+from = "/es/arqueologia-de-las-carboneras/el-sitio-bs3/index.html"
+to = "/arqueologia-de-las-carboneras/el-sitio-bs3/"
+
+[[redirects]]
+from = "/es/plan-du-site/index.html"
+to = "/plan-du-site/"
 
 [[redirects]]
 from = "/entrevistas-1/2026-quico-fagundez/index.html"
 to = "/fr/entrevistas-1/2026-quico-fagundez/"
 
 [[redirects]]
-from = "/fotos-y-peliculas/acervos-familiares/index.html"
-to = "/fr/fotos-y-peliculas/acervos-familiares/"
+from = "/es/el-proyecto/ciencia-abierta/index.html"
+to = "/el-proyecto/ciencia-abierta/"
+
+[[redirects]]
+from = "/es/projets/2026-jose-pita-casella/index.html"
+to = "/projets/2026-jose-pita-casella/"
+
+[[redirects]]
+from = "/es/paisajes-escondidos/index.html"
+to = "/paisajes-escondidos/"
+
+[[redirects]]
+from = "/es/arqueologia-de-las-carboneras/index.html"
+to = "/arqueologia-de-las-carboneras/"
+
+[[redirects]]
+from = "/es/expositions/archives-expositions/index.html"
+to = "/expositions/archives-expositions/"
 
 [[redirects]]
 from = "/el-proyecto-1/ciencia-abierta/index.html"
@@ -205,4 +277,8 @@ to = "/fr/el-proyecto-1/"
 [[redirects]]
 from = "/entrevistas-1/2026-luis-pesenti/index.html"
 to = "/fr/entrevistas-1/2026-luis-pesenti/"
+
+[[redirects]]
+from = "/es/arqueologia-de-las-carboneras/hablan-los-carbones/index.html"
+to = "/arqueologia-de-las-carboneras/hablan-los-carbones/"
 
