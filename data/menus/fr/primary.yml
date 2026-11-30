@@ -16,6 +16,15 @@ items:
     descendants_targets: []
     path: "/pages/el-proyecto-1/memoria-popular-del-carbon"
     file: content/fr/pages/el-proyecto-1/memoria-popular-del-carbon/_index.html
+  - title: Quiénes somos
+    slug: quienes-somos
+    target: "/fr/quienes-somos-1/"
+    kind: page
+    new_tab: false
+    children: []
+    descendants_targets: []
+    path: "/persons"
+    file: content/fr/persons/_index.html
   - title: Ciencia abierta
     slug: ciencia-abierta
     target: "/fr/el-proyecto-1/ciencia-abierta/"
@@ -58,6 +67,7 @@ items:
   - "/fr/el-proyecto-1/ciencia-abierta/"
   - "/fr/el-proyecto-1/memoria-popular-del-carbon/"
   - "/fr/organisations/"
+  - "/fr/quienes-somos-1/"
   path: "/pages/el-proyecto-1"
   file: content/fr/pages/el-proyecto-1/_index.html
 - title: Testimonios
