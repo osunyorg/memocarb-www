@@ -27,12 +27,20 @@ from = "/entrevistas-1/2026-jose-pita-casella/index.html"
 to = "/fr/entrevistas-1/2026-jose-pita-casella/"
 
 [[redirects]]
+from = "/fr/personnes/pierre-gautreau/index.html"
+to = "/fr/quienes-somos-1/pierre-gautreau/"
+
+[[redirects]]
 from = "/politique-de-confidentialite/index.html"
 to = "/fr/politique-de-confidentialite/"
 
 [[redirects]]
 from = "/paisajes-escondidos/index.html"
 to = "/fr/paisajes-escondidos/"
+
+[[redirects]]
+from = "/fr/personnes/equipe-editoriale/index.html"
+to = "/fr/quienes-somos-1/equipe-editoriale/"
 
 [[redirects]]
 from = "/agenda/index.html"
@@ -52,7 +60,7 @@ to = "/fr/contactos/"
 
 [[redirects]]
 from = "/personnes/index.html"
-to = "/fr/personnes/"
+to = "/fr/quienes-somos-1/"
 
 [[redirects]]
 from = "/testimonios-contados/index.html"
@@ -71,8 +79,16 @@ from = "/paisajes-escondidos/deforestaciones-olvidadas/index.html"
 to = "/fr/paisajes-escondidos/deforestaciones-olvidadas/"
 
 [[redirects]]
+from = "/fr/personnes/index.html"
+to = "/fr/quienes-somos-1/"
+
+[[redirects]]
 from = "/actualites/index.html"
 to = "/fr/actualites/"
+
+[[redirects]]
+from = "/fr/personnes/categories/equipo/index.html"
+to = "/fr/quienes-somos-1/categories/equipo/"
 
 [[redirects]]
 from = "/memorias-en-territorio/index.html"
@@ -136,15 +152,15 @@ to = "/fr/fotos-y-peliculas/"
 
 [[redirects]]
 from = "/personnes/equipe-editoriale/index.html"
-to = "/fr/personnes/equipe-editoriale/"
+to = "/fr/quienes-somos-1/equipe-editoriale/"
 
 [[redirects]]
 from = "/personnes/pierre-gautreau/index.html"
-to = "/fr/personnes/pierre-gautreau/"
+to = "/fr/quienes-somos-1/pierre-gautreau/"
 
 [[redirects]]
 from = "/personnes/categories/equipo/index.html"
-to = "/fr/personnes/categories/equipo/"
+to = "/fr/quienes-somos-1/categories/equipo/"
 
 [[redirects]]
 from = "/testimonios/2024-jose-fagundez/index.html"
