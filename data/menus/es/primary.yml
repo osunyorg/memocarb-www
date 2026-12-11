@@ -19,4 +19,11 @@ items:
   descendants_targets: []
   path: "/pages/testimonios-contados"
   file: content/es/pages/testimonios-contados/_index.html
+- title: Ciencia abierta
+  slug: ciencia-abierta
+  target: https://www.nakala.fr/collection/10.34847/nkl.185c0uf3
+  kind: url
+  new_tab: true
+  children: []
+  descendants_targets: []
 
