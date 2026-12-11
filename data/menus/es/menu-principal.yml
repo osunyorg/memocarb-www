@@ -1,0 +1,13 @@
+---
+title: Menu principal
+items:
+- title: El proyecto
+  slug: el-proyecto
+  target: "/el-proyecto/"
+  kind: page
+  new_tab: false
+  children: []
+  descendants_targets: []
+  path: "/pages/el-proyecto"
+  file: content/es/pages/el-proyecto/_index.html
+
