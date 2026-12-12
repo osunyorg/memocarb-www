@@ -160,7 +160,7 @@ to = "/fr/quienes-somos-1/categories/equipo/"
 
 [[redirects]]
 from = "/es/projets/index.html"
-to = "/projets/"
+to = "/entrevistas/"
 
 [[redirects]]
 from = "/es/quienes-somos-1/pierre-gautreau/index.html"
@@ -185,6 +185,10 @@ to = "/projets/2026-luis-pesenti/"
 [[redirects]]
 from = "/es/accessibilite/index.html"
 to = "/accessibilite/"
+
+[[redirects]]
+from = "/projets/index.html"
+to = "/entrevistas/"
 
 [[redirects]]
 from = "/personnes/equipe-editoriale/index.html"
