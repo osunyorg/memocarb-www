@@ -19,6 +19,10 @@ from = "/es/fichiers/2026/a-memocarb-josefagundez1-2024-06-28/index.html"
 to = "/fichiers/2026/a-memocarb-josefagundez1-2024-06-28/"
 
 [[redirects]]
+from = "/organisations/laboratoire-prodig/index.html"
+to = "/colaboradores/laboratoire-prodig/"
+
+[[redirects]]
 from = "/entrevistas-1/2026-jose-pita-casella/index.html"
 to = "/fr/entrevistas-1/2026-jose-pita-casella/"
 
@@ -159,6 +163,10 @@ from = "/fr/personnes/categories/equipo/index.html"
 to = "/fr/quienes-somos-1/categories/equipo/"
 
 [[redirects]]
+from = "/organisations/el-cenur-litoral-norte/index.html"
+to = "/colaboradores/el-cenur-litoral-norte/"
+
+[[redirects]]
 from = "/es/projets/index.html"
 to = "/entrevistas/"
 
@@ -219,6 +227,10 @@ from = "/testimonios/2024-jose-fagundez/index.html"
 to = "/fr/entrevistas-1/2024-jose-fagundez/"
 
 [[redirects]]
+from = "/organisations/pantheon-sorbonne-paris-1/index.html"
+to = "/colaboradores/pantheon-sorbonne-paris-1/"
+
+[[redirects]]
 from = "/es/fotos-y-peliculas/acervos-familiares/index.html"
 to = "/fotos-y-peliculas/acervos-familiares/"
 
@@ -231,8 +243,12 @@ from = "/es/fotos-y-peliculas/las-carboneras-en-la-prensa/index.html"
 to = "/fotos-y-peliculas/las-carboneras-en-la-prensa/"
 
 [[redirects]]
+from = "/organisations/index.html"
+to = "/colaboradores/"
+
+[[redirects]]
 from = "/es/organisations/index.html"
-to = "/organisations/"
+to = "/colaboradores/"
 
 [[redirects]]
 from = "/es/mapas/index.html"
@@ -245,6 +261,10 @@ to = "/arqueologia-de-las-carboneras/el-sitio-bs3/"
 [[redirects]]
 from = "/es/plan-du-site/index.html"
 to = "/plan-du-site/"
+
+[[redirects]]
+from = "/organisations/el-sistema-nacional-de-areas-protegidas/index.html"
+to = "/colaboradores/el-sistema-nacional-de-areas-protegidas/"
 
 [[redirects]]
 from = "/entrevistas-1/2026-quico-fagundez/index.html"
