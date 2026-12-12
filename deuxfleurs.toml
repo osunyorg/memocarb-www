@@ -51,10 +51,6 @@ from = "/entrevistas/index.html"
 to = "/testimonios-contados-1/"
 
 [[redirects]]
-from = "/es/paisajes-escondidos/deforestaciones-olvidadas/index.html"
-to = "/paisajes-escondidos/deforestaciones-olvidadas/"
-
-[[redirects]]
 from = "/fr/personnes/equipe-editoriale/index.html"
 to = "/fr/quienes-somos-1/equipe-editoriale/"
 
@@ -77,10 +73,6 @@ to = "/el-monte-despues-del-carbon/"
 [[redirects]]
 from = "/entrevistas-1/2024-jose-fagundez/index.html"
 to = "/fr/entrevistas-1/2024-jose-fagundez/"
-
-[[redirects]]
-from = "/es/paisajes-escondidos/hornos/index.html"
-to = "/paisajes-escondidos/hornos/"
 
 [[redirects]]
 from = "/es/quienes-somos-1/michelle-elliott/index.html"
@@ -109,10 +101,6 @@ to = "/expositions/"
 [[redirects]]
 from = "/personnes/index.html"
 to = "/fr/quienes-somos-1/"
-
-[[redirects]]
-from = "/es/paisajes-escondidos/la-memoria-del-monte/index.html"
-to = "/paisajes-escondidos/la-memoria-del-monte/"
 
 [[redirects]]
 from = "/es/fichiers/index.html"
@@ -145,10 +133,6 @@ to = "/fotos-y-peliculas/"
 [[redirects]]
 from = "/es/el-proyecto/index.html"
 to = "/el-proyecto/"
-
-[[redirects]]
-from = "/es/paisajes-escondidos/infraestructuras-carboneras/index.html"
-to = "/paisajes-escondidos/infraestructuras-carboneras/"
 
 [[redirects]]
 from = "/es/bitacora-de-investigacion/index.html"
