@@ -10,22 +10,23 @@ items:
   descendants_targets: []
   path: "/pages/el-proyecto"
   file: content/es/pages/el-proyecto/_index.html
-- title: Testimonios contados
-  slug: testimonios-contados
-  target: "/testimonios-contados/"
-  kind: page
-  new_tab: false
-  children: []
-  descendants_targets: []
-  path: "/pages/testimonios-contados"
-  file: content/es/pages/testimonios-contados/_index.html
 - title: Documentación
   slug: documentacion
   target: ''
   kind: blank
   new_tab: false
-  children: []
-  descendants_targets: []
+  children:
+  - title: Fotos y películas
+    slug: fotos-y-peliculas
+    target: "/fotos-y-peliculas/"
+    kind: page
+    new_tab: false
+    children: []
+    descendants_targets: []
+    path: "/pages/fotos-y-peliculas"
+    file: content/es/pages/fotos-y-peliculas/_index.html
+  descendants_targets:
+  - "/fotos-y-peliculas/"
 - title: Ciencia abierta
   slug: ciencia-abierta
   target: https://www.nakala.fr/collection/10.34847/nkl.185c0uf3

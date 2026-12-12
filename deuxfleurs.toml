@@ -47,6 +47,10 @@ from = "/es/cancionero-carbonero/index.html"
 to = "/cancionero-carbonero/"
 
 [[redirects]]
+from = "/entrevistas/index.html"
+to = "/testimonios-contados-1/"
+
+[[redirects]]
 from = "/es/paisajes-escondidos/deforestaciones-olvidadas/index.html"
 to = "/paisajes-escondidos/deforestaciones-olvidadas/"
 
@@ -127,10 +131,6 @@ from = "/es/el-proyecto/memoria-popular-del-carbon/index.html"
 to = "/el-proyecto/memoria-popular-del-carbon/"
 
 [[redirects]]
-from = "/es/testimonios-contados/index.html"
-to = "/testimonios-contados/"
-
-[[redirects]]
 from = "/es/contactos/index.html"
 to = "/contactos/"
 
@@ -151,10 +151,6 @@ from = "/es/paisajes-escondidos/infraestructuras-carboneras/index.html"
 to = "/paisajes-escondidos/infraestructuras-carboneras/"
 
 [[redirects]]
-from = "/es/fotos-y-peliculas/documentales/index.html"
-to = "/fotos-y-peliculas/documentales/"
-
-[[redirects]]
 from = "/es/bitacora-de-investigacion/index.html"
 to = "/bitacora-de-investigacion/"
 
@@ -168,7 +164,7 @@ to = "/colaboradores/el-cenur-litoral-norte/"
 
 [[redirects]]
 from = "/es/projets/index.html"
-to = "/entrevistas/"
+to = "/testimonios-contados-1/"
 
 [[redirects]]
 from = "/es/quienes-somos-1/pierre-gautreau/index.html"
@@ -196,7 +192,7 @@ to = "/accessibilite/"
 
 [[redirects]]
 from = "/projets/index.html"
-to = "/entrevistas/"
+to = "/testimonios-contados-1/"
 
 [[redirects]]
 from = "/personnes/equipe-editoriale/index.html"
@@ -231,16 +227,8 @@ from = "/organisations/pantheon-sorbonne-paris-1/index.html"
 to = "/colaboradores/pantheon-sorbonne-paris-1/"
 
 [[redirects]]
-from = "/es/fotos-y-peliculas/acervos-familiares/index.html"
-to = "/fotos-y-peliculas/acervos-familiares/"
-
-[[redirects]]
 from = "/es/quienes-somos-1/christine-lucas/index.html"
 to = "/quienes-somos-1/christine-lucas/"
-
-[[redirects]]
-from = "/es/fotos-y-peliculas/las-carboneras-en-la-prensa/index.html"
-to = "/fotos-y-peliculas/las-carboneras-en-la-prensa/"
 
 [[redirects]]
 from = "/organisations/index.html"
