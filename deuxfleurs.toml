@@ -127,10 +127,6 @@ from = "/fr/personnes/index.html"
 to = "/fr/quienes-somos-1/"
 
 [[redirects]]
-from = "/es/fotos-y-peliculas/index.html"
-to = "/fotos-y-peliculas/"
-
-[[redirects]]
 from = "/es/el-proyecto/index.html"
 to = "/el-proyecto/"
 
