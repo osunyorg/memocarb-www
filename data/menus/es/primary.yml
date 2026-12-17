@@ -52,7 +52,7 @@ items:
     descendants_targets: []
     path: "/pages/cancionero-carbonero"
     file: content/es/pages/cancionero-carbonero/_index.html
-  - title: Mediacion científica
+  - title: Mediación científica
     slug: mediacion-cientifica
     target: "/mediacion-cientifica/"
     kind: page
