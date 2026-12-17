@@ -43,9 +43,48 @@ items:
     descendants_targets: []
     path: "/pages/fotos-y-peliculas"
     file: content/es/pages/fotos-y-peliculas/_index.html
+  - title: Cancionero carbonero
+    slug: cancionero-carbonero
+    target: "/cancionero-carbonero/"
+    kind: page
+    new_tab: false
+    children: []
+    descendants_targets: []
+    path: "/pages/cancionero-carbonero"
+    file: content/es/pages/cancionero-carbonero/_index.html
+  - title: Memorias en territorio
+    slug: memorias-en-territorio
+    target: "/memorias-en-territorio/"
+    kind: page
+    new_tab: false
+    children: []
+    descendants_targets: []
+    path: "/pages/memorias-en-territorio"
+    file: content/es/pages/memorias-en-territorio/_index.html
+  - title: Carboneras y ecología del monte
+    slug: carboneras-y-ecologia-del-monte
+    target: "/carboneras-y-ecologia-del-monte/"
+    kind: page
+    new_tab: false
+    children: []
+    descendants_targets: []
+    path: "/pages/carboneras-y-ecologia-del-monte"
+    file: content/es/pages/carboneras-y-ecologia-del-monte/_index.html
   descendants_targets:
+  - "/cancionero-carbonero/"
+  - "/carboneras-y-ecologia-del-monte/"
   - "/fotos-y-peliculas/"
+  - "/memorias-en-territorio/"
   - "/paisajes-escondidos/"
+- title: Bitácora de investigación
+  slug: bitacora-de-investigacion
+  target: "/bitacora-de-investigacion/"
+  kind: page
+  new_tab: false
+  children: []
+  descendants_targets: []
+  path: "/pages/bitacora-de-investigacion"
+  file: content/es/pages/bitacora-de-investigacion/_index.html
 - title: Contribuir
   slug: contribuir
   target: "/contribui-al-proyecto/"
