@@ -9,7 +9,7 @@ breadcrumb_title: >-
 url: "/contribui-al-proyecto/"
 slug: "contribui-al-proyecto"
 date: 2026-08-19T13:45:39+02:00
-lastmod: 2026-11-30T13:52:07+01:00
+lastmod: 2026-12-17T15:47:44+01:00
 meta:
   hugo:
     permalink: "/contribui-al-proyecto/"
@@ -18,7 +18,7 @@ meta:
     slug: "contribui-al-proyecto"
   dates:
     created_at: 2026-11-30T13:51:28+01:00
-    updated_at: 2026-11-30T13:52:07+01:00
+    updated_at: 2026-12-17T15:47:44+01:00
     published_at: 2026-08-19T13:45:39+02:00
 search:
   id: "d9e86050-6534-446a-8aa4-9f4fcc73298c"
@@ -29,7 +29,8 @@ search:
   title: >-
     Contribuí al proyecto
 
-
+  body: >-
+    <p>Titulo  <br>  </p>  <p>Ciencia y contribucion</p>  <p>Informaciones y colaboracion</p>  <p> Titulo  <br> Laboratorio tututut <br>Monsieur tututut <br>2 rue du tutut <br>tututu <br>35400 <br>Saint-Malo <br>Francia <br>https://memocarb.com</p>  <p># <br>#</p>  <p># <br>#</p>  <p>Du lundi au vendredi</p>
 
 breadcrumbs:
   - title: >-
@@ -41,7 +42,7 @@ breadcrumbs:
 design:
   full_width: false
   toc:
-    present: false
+    present: true
     offcanvas: false
 
 
@@ -58,9 +59,183 @@ header_cta:
 
 
 contents_reading_time:
-  seconds: 0
+  seconds: 7
   text: >-
     moins d'une minute
 contents:
+  - kind: block
+    template: title
+    title: >-
+      Titulo
+    slug: >-
+      titulo
+    ranks:
+      base: 2
+      self: 2
+    top:
+      active: true
+      title: 
+        value: >-
+          Titulo
+        heading: 2
+
+    data:
+      layout: classic
+
+
+  - kind: block
+    template: persons
+
+
+    ranks:
+      base: 3
+      children: 3
+    top:
+      active: false
+
+    data:
+
+      layout: grid
+      options:
+        image: true
+        summary: false
+        link: false
+        contact: true
+
+      persons:
+        - permalink: "/quienes-somos-1/pierre-gautreau/"
+          path: "/persons/pierre-gautreau"
+          slug: "pierre-gautreau"
+          file: "content/es/persons/pierre-gautreau.html"
+          role: >-
+            Ciencia y contribucion
+        - permalink: "/quienes-somos-1/federico-berrade/"
+          path: "/persons/federico-berrade"
+          slug: "federico-berrade"
+          file: "content/es/persons/federico-berrade.html"
+          role: >-
+            Informaciones y colaboracion
+      quantity: 2
+
+
+  - kind: block
+    template: title
+    title: >-
+      Titulo
+    slug: >-
+      titulo
+    ranks:
+      base: 2
+      self: 2
+    top:
+      active: true
+      title: 
+        value: >-
+          Titulo
+        heading: 2
+
+    data:
+      layout: classic
+
+
+  - kind: block
+    template: contact
+    title: >-
+      Laboratorio
+    slug: >-
+      laboratorio
+    ranks:
+      base: 3
+      self: 3
+      children: 4
+    top:
+      active: true
+      title: 
+        value: >-
+          Laboratorio
+        heading: 3
+      description: >-
+        <p>tututut</p>
+    data:
+      description: >-
+        <p>tututut</p>
+      name: >-
+        Monsieur tututut
+      information: >-
+        <p>tututu</p>
+      contact_details:
+        postal_address:
+          data:
+
+            address: >-
+              2 rue du tutut
+
+            zipcode: >-
+              35400
+            city: >-
+              Saint-Malo
+            country:
+              name: >-
+                France
+              alpha2: >-
+                FR
+              alpha3: >-
+                FRA
+          text: >-
+            2 rue du tutut 35400 Saint-Malo FRANCE
+          html: >-
+            <address itemprop="address" itemscope itemtype="https://schema.org/PostalAddress"> <span itemprop="streetAddress">2 rue du tutut</span> <span itemprop="postalCode">35400</span> <span itemprop="addressLocality">Saint-Malo</span> <span itemprop="addressCountry">FRANCE</span></address>
+        phone_numbers:
+          list:
+            - label: >-
+                0786096681
+              value: >-
+                tel:0786096681
+        emails:
+          list:
+            - label: >-
+                julien@institut.design
+              value: >-
+                mailto:julien@institut.design
+        websites:
+          website:
+            label: >-
+              memocarb.com
+            value: >-
+              https://memocarb.com
+        social_networks:
+          facebook:
+            label: >-
+              #
+            value: >-
+              https://www.facebook.com/#
+          instagram:
+            label: >-
+              #
+            value: >-
+              https://instagram.com/#
+          linkedin:
+            label: >-
+              #
+            value: >-
+              #/
+          youtube:
+            label: >-
+              #
+            value: >-
+              https://www.youtube.com/@#
+
+      timetable:
+        - 
+          title: >-
+            Du lundi au vendredi
+          time_slot_morning:
+            from: "09:00"
+            to: "12:00"
+          time_slot_afternoon:
+            from: "13:30"
+            to: "17:00"
+
+
 
 ---
