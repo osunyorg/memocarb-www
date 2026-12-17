@@ -46,11 +46,13 @@ items:
   descendants_targets:
   - "/fotos-y-peliculas/"
   - "/paisajes-escondidos/"
-- title: Ciencia abierta
-  slug: ciencia-abierta
-  target: https://www.nakala.fr/collection/10.34847/nkl.185c0uf3
-  kind: url
-  new_tab: true
+- title: Contribuir
+  slug: contribuir
+  target: "/contribui-al-proyecto/"
+  kind: page
+  new_tab: false
   children: []
   descendants_targets: []
+  path: "/pages/contribui-al-proyecto"
+  file: content/es/pages/contribui-al-proyecto/_index.html
 
