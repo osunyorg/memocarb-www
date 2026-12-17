@@ -127,10 +127,6 @@ from = "/es/el-proyecto/memoria-popular-del-carbon/index.html"
 to = "/el-proyecto/memoria-popular-del-carbon/"
 
 [[redirects]]
-from = "/es/contactos/index.html"
-to = "/contactos/"
-
-[[redirects]]
 from = "/fr/personnes/index.html"
 to = "/fr/quienes-somos-1/"
 
@@ -231,10 +227,6 @@ from = "/es/organisations/index.html"
 to = "/colaboradores/"
 
 [[redirects]]
-from = "/es/arqueologia-de-las-carboneras/el-sitio-bs3/index.html"
-to = "/arqueologia-de-las-carboneras/el-sitio-bs3/"
-
-[[redirects]]
 from = "/es/plan-du-site/index.html"
 to = "/plan-du-site/"
 
@@ -263,10 +255,6 @@ from = "/es/paisajes-escondidos/index.html"
 to = "/paisajes-escondidos/"
 
 [[redirects]]
-from = "/es/arqueologia-de-las-carboneras/index.html"
-to = "/arqueologia-de-las-carboneras/"
-
-[[redirects]]
 from = "/es/expositions/archives-expositions/index.html"
 to = "/expositions/archives-expositions/"
 
@@ -281,8 +269,4 @@ to = "/fr/el-proyecto-1/"
 [[redirects]]
 from = "/entrevistas-1/2026-luis-pesenti/index.html"
 to = "/fr/entrevistas-1/2026-luis-pesenti/"
-
-[[redirects]]
-from = "/es/arqueologia-de-las-carboneras/hablan-los-carbones/index.html"
-to = "/arqueologia-de-las-carboneras/hablan-los-carbones/"
 
