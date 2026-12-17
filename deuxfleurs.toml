@@ -23,6 +23,10 @@ from = "/organisations/laboratoire-prodig/index.html"
 to = "/colaboradores/laboratoire-prodig/"
 
 [[redirects]]
+from = "/projets/2026-quico-fagundez/index.html"
+to = "/testimonios-contados-1/2026-quico-fagundez/"
+
+[[redirects]]
 from = "/entrevistas-1/2026-jose-pita-casella/index.html"
 to = "/fr/entrevistas-1/2026-jose-pita-casella/"
 
@@ -40,11 +44,15 @@ to = "/quienes-somos-1/mathilde-maubert-zuniga/"
 
 [[redirects]]
 from = "/es/projets/2026-quico-fagundez/index.html"
-to = "/projets/2026-quico-fagundez/"
+to = "/testimonios-contados-1/2026-quico-fagundez/"
 
 [[redirects]]
 from = "/es/cancionero-carbonero/index.html"
 to = "/cancionero-carbonero/"
+
+[[redirects]]
+from = "/projets/2026-luis-pesenti/index.html"
+to = "/testimonios-contados-1/2026-luis-pesenti/"
 
 [[redirects]]
 from = "/entrevistas/index.html"
@@ -164,11 +172,15 @@ to = "/quienes-somos-1/"
 
 [[redirects]]
 from = "/es/projets/2026-luis-pesenti/index.html"
-to = "/projets/2026-luis-pesenti/"
+to = "/testimonios-contados-1/2026-luis-pesenti/"
 
 [[redirects]]
 from = "/es/accessibilite/index.html"
 to = "/accessibilite/"
+
+[[redirects]]
+from = "/projets/2026-jose-pita-casella/index.html"
+to = "/testimonios-contados-1/2026-jose-pita-casella/"
 
 [[redirects]]
 from = "/projets/index.html"
@@ -184,7 +196,7 @@ to = "/memorias-en-territorio/"
 
 [[redirects]]
 from = "/es/projets/2024-jose-fagundez/index.html"
-to = "/projets/2024-jose-fagundez/"
+to = "/testimonios-contados-1/2024-jose-fagundez/"
 
 [[redirects]]
 from = "/personnes/pierre-gautreau/index.html"
@@ -244,7 +256,11 @@ to = "/el-proyecto/ciencia-abierta/"
 
 [[redirects]]
 from = "/es/projets/2026-jose-pita-casella/index.html"
-to = "/projets/2026-jose-pita-casella/"
+to = "/testimonios-contados-1/2026-jose-pita-casella/"
+
+[[redirects]]
+from = "/projets/2024-jose-fagundez/index.html"
+to = "/testimonios-contados-1/2024-jose-fagundez/"
 
 [[redirects]]
 from = "/es/paisajes-escondidos/index.html"
