@@ -231,10 +231,6 @@ from = "/es/organisations/index.html"
 to = "/colaboradores/"
 
 [[redirects]]
-from = "/es/mapas/index.html"
-to = "/mapas/"
-
-[[redirects]]
 from = "/es/arqueologia-de-las-carboneras/el-sitio-bs3/index.html"
 to = "/arqueologia-de-las-carboneras/el-sitio-bs3/"
 
