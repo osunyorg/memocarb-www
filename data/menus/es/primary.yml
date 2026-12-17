@@ -52,15 +52,15 @@ items:
     descendants_targets: []
     path: "/pages/cancionero-carbonero"
     file: content/es/pages/cancionero-carbonero/_index.html
-  - title: Memorias en territorio
-    slug: memorias-en-territorio
-    target: "/memorias-en-territorio/"
+  - title: Mediacion científica
+    slug: mediacion-cientifica
+    target: "/mediacion-cientifica/"
     kind: page
     new_tab: false
     children: []
     descendants_targets: []
-    path: "/pages/memorias-en-territorio"
-    file: content/es/pages/memorias-en-territorio/_index.html
+    path: "/pages/mediacion-cientifica"
+    file: content/es/pages/mediacion-cientifica/_index.html
   - title: Carboneras y ecología del monte
     slug: carboneras-y-ecologia-del-monte
     target: "/carboneras-y-ecologia-del-monte/"
@@ -74,7 +74,7 @@ items:
   - "/cancionero-carbonero/"
   - "/carboneras-y-ecologia-del-monte/"
   - "/fotos-y-peliculas/"
-  - "/memorias-en-territorio/"
+  - "/mediacion-cientifica/"
   - "/paisajes-escondidos/"
 - title: Bitácora de investigación
   slug: bitacora-de-investigacion
